@@ -1,0 +1,192 @@
+/* Ensure html and body take full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  width: 100vw;
+}
+
+/* This makes the container stretch full height and use flexbox */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+
+.container {
+  display: flex;
+  flex: 1;
+  max-width: 100%;
+  gap: 50px;
+  height: 100%;
+  margin-right: 1em;
+}
+
+    /* Sidebar */
+
+    /* add ko lng */
+    nav a {
+  color: white;
+  background-color: #e4e9ecbd;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #a309eb;
+}
+
+nav a.active {
+  background-color: #7b099e;
+}
+/* add ko lng */
+
+p{
+  font-size: large;
+  font-weight: 50%;
+}
+    
+   aside.sidebar {
+  width: 300px;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 1rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* optional */
+   }
+
+
+    aside.sidebar .logo-container {
+      background: #a3a3a3;
+      margin: 0 24px;
+      border-radius: 24px;
+      padding: 16px 0;
+      text-align: center;
+      color: #1a1a1a;
+    }
+    aside.sidebar .logo-container img {
+      width: 80px;
+      height: 80px;
+      border-radius: 24px;
+      display: block;
+      margin: 0 auto;
+    }
+    aside.sidebar nav {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-left: 24px;
+    }
+    aside.sidebar nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 16px;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background-color 0.3s;
+    }
+    aside.sidebar nav a.active,
+    aside.sidebar nav a:hover {
+      background-color: #4b4b4b;
+    }
+    aside.sidebar .admin-container {
+      background: #a3a3a3;
+      margin: 0 24px 24px 24px;
+      border-radius: 24px;
+      padding: 16px 0;
+      text-align: center;
+      color: #1a1a1a;
+    }
+    aside.sidebar .admin-container img {
+      width: 120px;
+      height: 140px;
+      border-radius: 48px 48px 0 0;
+      display: block;
+      margin: 0 auto;
+    }
+   /* Main content fills remaining space */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+ 
+  
+}
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      margin-bottom: 14px;
+    }
+    .top-bar button,
+    .top-bar .btn {
+      padding: 1.3em 3em;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+        font-weight: 500;
+        color: #000;
+        background-color: #cccccc;
+        border: none;
+        border-radius: 45px;
+        box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease 0s;
+        cursor: pointer;
+        outline: none;
+     }
+     .adminSign{
+         padding: 1.3em 3em;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+        font-weight: 500;
+        color: #000;
+        background-color: #cccccc;
+        border: none;
+        border-radius: 45px;
+        box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease 0s;
+        outline: none;
+         font-family: 'Arial', sans-serif;
+
+     }
+
+    button .btn:hover {
+        background-color: #550b92;
+        box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.712);
+        color: #fff;
+        transform: translateY(-7px);
+      }
+       
+
+    .top-bar .btn i {
+      font-size: 14px;
+    }
+
+    .btn:hover{
+         background-color: #550b92;
+        box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.712);
+        color: #fff;
+        transform: translateY(-7px);
+
+    }
+
+    .content {
+      background: #8b7f7f;
+      border-radius: 24px;
+      padding: 24px;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      justify-content: center;
+      height:390px;
+    }

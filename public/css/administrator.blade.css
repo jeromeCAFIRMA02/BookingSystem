@@ -1,0 +1,643 @@
+/* Ensure html and body take full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  width: 100vw;
+}
+
+/* This makes the container stretch full height and use flexbox */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+
+.container {
+  display: flex;
+  flex: 1;
+  max-width: 100%;
+  gap: 25px;
+  height: 100%;
+  margin-right: 2em;
+
+}
+
+    /* Sidebar */
+
+    /* add ko lng */
+    nav a {
+  color: white;
+  background-color: #e4e9ecbd;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 5px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #a309eb;
+}
+
+nav a.active {
+  background-color: #7b099e;
+}
+/* add ko lng */
+
+p{
+  font-size: large;
+  font-weight: 50%;
+}
+    
+   aside.sidebar {
+  width: 300px;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 1rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* optional */
+   }
+
+
+    aside.sidebar .logo-container {
+      background: #a3a3a3;
+      margin: 0 24px;
+      border-radius: 24px;
+      padding: 16px 0;
+      text-align: center;
+      color: #1a1a1a;
+    }
+    aside.sidebar .logo-container img {
+      width: 80px;
+      height: 80px;
+      border-radius: 24px;
+      display: block;
+      margin: 0 auto;
+    }
+    aside.sidebar nav {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-left: 24px;
+    }
+    aside.sidebar nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      padding: 8px 16px;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background-color 0.3s;
+    }
+    aside.sidebar nav a.active,
+    aside.sidebar nav a:hover {
+      background-color: #4b4b4b;
+    }
+    aside.sidebar .admin-container {
+      background: #a3a3a3;
+      margin: 0 24px 24px 24px;
+      border-radius: 24px;
+      padding: 16px 0;
+      text-align: center;
+      color: #1a1a1a;
+    }
+    aside.sidebar .admin-container img {
+      width: 120px;
+      height: 140px;
+      border-radius: 48px 48px 0 0;
+      display: block;
+      margin: 0 auto;
+    }
+   /* Main content fills remaining space */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  
+}
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      margin-bottom: 14px;
+    }
+    .top-bar button,
+    .top-bar .btn {
+      padding: 1.3em 3em;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+        font-weight: 500;
+        color: #000;
+        background-color: #cccccc;
+        border: none;
+        border-radius: 45px;
+        box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease 0s;
+        cursor: pointer;
+        outline: none;
+     }
+    button:hover {
+        background-color: #550b92;
+        box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.712);
+        color: #fff;
+        transform: translateY(-7px);
+      }
+       
+
+    .top-bar .btn i {
+      font-size: 14px;
+    }
+
+    .btn:hover{
+         background-color: #550b92;
+        box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.712);
+        color: #fff;
+        transform: translateY(-7px);
+
+    }
+
+    .content {
+      background: #8b7f7f;
+      border-radius: 24px;
+      padding: 24px;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      justify-content: center;
+      height:390px;
+      max-width: max-content;
+    }
+    /* Calendar container with shadows */
+    .calendar-wrapper {
+      position: relative;
+      width: 300px;
+      min-width: 280px;
+      height: 360px;
+      flex-shrink: 0;
+    }
+    .shadow-layer1,
+    .shadow-layer2 {
+      position: absolute;
+      border-radius: 24px;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      z-index: -10;
+    }
+    .shadow-layer1 {
+      background: #6b5e5e;
+      opacity: 0.5;
+      top: 12px;
+      left: 12px;
+    }
+    .shadow-layer2 {
+      background: #7a6d6d;
+      opacity: 0.7;
+      top: 6px;
+      left: 6px;
+    }
+    .calendar {
+      background: white;
+      border-radius: 24px;
+      padding: 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+    }
+    .calendar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #a3a3a3;
+      font-weight: 300;
+      font-size: 14px;
+      margin-bottom: 12px;
+      user-select: none;
+    }
+    .calendar-header button {
+      background: none;
+      border: none;
+      color: #a3a3a3;
+      font-size: 20px;
+      cursor: pointer;
+      font-weight: 300;
+      padding: 0 8px;
+      line-height: 1;
+    }
+    .calendar-header .month-year {
+      font-size: 16px;
+      font-weight: 300;
+      text-align: center;
+      flex-grow: 1;
+    }
+    .weekdays {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      color: #a3a3a3;
+      font-weight: 300;
+      font-size: 12px;
+      margin-bottom: 8px;
+      user-select: none;
+    }
+    .weekdays div {
+      text-align: center;
+    }
+    .dates-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      grid-template-rows: repeat(6, 1fr);
+      flex-grow: 1;
+      font-size: 12px;
+      font-weight: 300;
+      user-select: none;
+      overflow-y: auto;
+    }
+    .date-cell {
+      padding: 12px 0;
+      text-align: center;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+      user-select: none;
+    }
+    .date-cell:hover {
+      background-color: #e0e0e0;
+    }
+    .date-cell.inactive {
+      color: #666666;
+      cursor: default;
+    }
+    .date-cell.available {
+      background-color: #1e40af;
+      color: white;
+    }
+    .date-cell.not-available {
+      background-color: #fca5a5;
+      color: #6b21a8;
+    }
+    .date-cell.holiday {
+      background-color: #fde68a;
+      color: #6b21a8;
+    }
+    .date-cell.selected {
+      background-color: #d4d4d4;
+      color: #4b5563;
+      border-top-right-radius: 16px;
+    }
+    .calendar-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+      font-size: 12px;
+      color: #a3a3a3;
+      font-weight: 300;
+    }
+    .calendar-footer input {
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 12px;
+      width: 80px;
+      outline: none;
+    }
+    .calendar-footer button {
+      background: none;
+      border: 1px solid #d1d5db;
+      border-radius: 16px;
+      padding: 6px 12px;
+      font-size: 12px;
+      cursor: pointer;
+      color: #a3a3a3;
+      font-weight: 300;
+    }
+    /* Time section */
+    .time-section {
+      background: #8b7f7f;
+      border-radius: 24px;
+      padding: 24px;
+      width: 280px;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      color: white;
+    }
+    .time-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .time-header h2 {
+      font-weight: 300;
+      font-size: 18px;
+      margin: 0;
+    }
+    .time-header .btn-group {
+      display: flex;
+      gap: 8px;
+    }
+    .time-header button {
+      background: #d1d5db;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 14px;
+      cursor: pointer;
+      color: #1f2937;
+      font-weight: 300;
+      transition: background-color 0.2s ease;
+    }
+    .time-header button:hover {
+      background-color: #9ca3af;
+    }
+    .time-slots {
+      flex-grow: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 288px;
+    }
+    .time-slot {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .time-slot button.time-btn {
+      flex-grow: 1;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 0;
+      font-size: 16px;
+      font-weight: 300;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      color: white;
+    }
+    .time-btn.available {
+      background-color: #4f46e5;
+    }
+    .time-btn.not-available {
+      background-color: #a64b4b;
+    }
+    .time-btn.other {
+      background-color: #9ca3af;
+    }
+    .time-slot button.time-btn:hover {
+      filter: brightness(0.9);
+    }
+    .time-slot button.remove-btn {
+      background: none;
+      border: none;
+      color: #dc2626;
+      font-size: 18px;
+      cursor: pointer;
+      padding: 4px;
+      transition: color 0.2s ease;
+    }
+    .time-slot button.remove-btn:hover {
+      color: #b91c1c;
+    }
+    /* Color indicator */
+    aside.color-indicator {
+      background: #4b4444;
+      border-radius: 24px;
+      padding: 16px;
+      width: 140px;
+      height: 200px;
+      color: white;
+      font-size: 12px;
+      font-weight: 300;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-sizing: border-box;
+    }
+    aside.color-indicator h3 {
+      margin: 0 0 4px 0;
+      font-weight: 400;
+      font-size: 14px;
+      height: 40px;
+    }
+    .color-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .color-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+    }
+    .color-red {
+      background-color: #ef4444;
+    }
+    .color-yellow {
+      background-color: #facc15;
+    }
+    .color-blue {
+      background-color: #2563eb;
+    }
+    /* Responsive */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+      aside.sidebar {
+        width: 100%;
+        max-width: 360px;
+        margin-bottom: 24px;
+      }
+      main {
+        width: 100%;
+      }
+      .content {
+        flex-direction: column;
+        align-items: center;
+      }
+      .calendar-wrapper,
+      .time-section {
+        width: 100%;
+        max-width: 360px;
+      }
+      aside.color-indicator {
+        width: 100%;
+        max-width: 360px;
+        margin-left: 0;
+      }
+    }
+    /*modal box*/
+    .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: none; /* hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  max-width: 1000px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/*Table*/
+     table {
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    border: solid black 1px;
+    border-radius: 10px;
+  }
+  /* Fully redesigned modern admin table */
+
+.table-container {
+  max-height: 500px;
+  overflow-y: auto;
+  overflow-x: auto;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin: auto;
+  width: 95%;
+}
+
+.admin-table {
+  width: 90vw;
+  border-collapse: collapse;
+  min-width: 700px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.admin-table thead {
+  background-color: #f5f5f5;
+}
+
+.admin-table thead th {
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.admin-table tbody tr {
+  background-color: #fff;
+  transition: background 0.2s;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.admin-table tbody td {
+  padding: 14px 20px;
+  font-size: 14px;
+  color: #444;
+  white-space: nowrap;
+}
+
+.admin-table td .action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn, .delete-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.edit-btn {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #b91c1c;
+}
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    table {
+      border-spacing: 0 8px;
+      margin: 20px 12px;
+    }
+    thead th,
+    tbody tr td {
+      padding: 12px 12px 12px 12px;
+    }
+    tbody tr td:nth-child(2) {
+      min-width: 140px;
+      gap: 8px;
+    }
+    img.product-img {
+      width: 32px;
+      height: 32px;
+    }
+    button.edit-btn {
+      padding: 6px 12px;
+      font-size: 11px;
+    }
+  }
+  
